@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this playbook, please cite it as below."
+title: "Public-sector AI implementation playbook"
+version: "0.2"
+date-released: "2026-12-30"
+authors:
+  - family-names: Jain
+    given-names: Nakul
+    affiliation: "APLYD, the AI and digital transformation venture of Athena Infonomics"
+    orcid: "https://orcid.org/0009-0003-4013-3414"
+license: CC-BY-4.0
